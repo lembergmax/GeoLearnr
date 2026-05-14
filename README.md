@@ -25,6 +25,14 @@ GeoLearnr ist eine Chrome-/Edge-Browsererweiterung für GeoGuessr-Lernen. Das Si
   <img src="assets/images/3fb85447ad-bollard-873.jpg" width="520" alt="GeoLearnr Beispielbild für GeoGuessr-Meta">
 </p>
 
+## Screenshots
+
+<p align="center">
+  <img src="images/img-1.png" width="260" alt="GeoLearnr Screenshot 1">
+  <img src="images/img-2.png" width="260" alt="GeoLearnr Screenshot 2">
+  <img src="images/img-3.png" width="260" alt="GeoLearnr Screenshot 3">
+</p>
+
 ## Datenumfang
 
 Die aktuelle generierte Datendatei enthält vier Elementtypen:
@@ -88,6 +96,10 @@ Das Custom Icon liegt als Vektorquelle und in den drei vom Manifest genutzten PN
 Browser Erweiterung/
   manifest.json
   service-worker.js
+  images/
+    img-1.png
+    img-2.png
+    img-3.png
   assets/
     icons/
       icon.svg
