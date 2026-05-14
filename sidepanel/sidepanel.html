@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GeoLearnr</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">GeoLearnr</p>
+          <h1>Elemente eingrenzen</h1>
+          <p id="activeElementLabel" class="active-element-label">Lade Elemente...</p>
+        </div>
+        <div class="top-actions">
+          <div id="dataBadge" class="data-badge" role="status">Lade Daten...</div>
+          <button id="themeButton" type="button" class="theme-button" aria-label="Farbschema wechseln">System</button>
+        </div>
+      </header>
+
+      <section class="filter-block" aria-label="Element">
+        <div class="filter-head">
+          <h2>Element</h2>
+          <p>Zwischen Bollards, Rifts, Sidewalks und Post Boxes wechseln.</p>
+        </div>
+        <div id="elementTabs" class="element-switch" role="tablist" aria-label="Elementtyp"></div>
+      </section>
+
+      <div class="searchbar">
+        <input
+          id="searchInput"
+          type="search"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="Suchen..."
+          aria-label="GeoLearnr durchsuchen"
+        />
+      </div>
+
+      <section class="filters" aria-label="Filter">
+        <div class="filter-block">
+          <div class="filter-head">
+            <h2>Kontinent</h2>
+            <p>Ein oder mehrere Zielräume.</p>
+          </div>
+          <div id="continentChips" class="chip-group" role="group" aria-label="Kontinent"></div>
+        </div>
+
+        <div class="filter-block">
+          <div class="filter-head">
+            <h2>Land</h2>
+            <p>Klick auf ein Land oder wähle aus der Liste.</p>
+            <div class="filter-head-actions" role="tablist" aria-label="Länder-Ansicht">
+              <button
+                id="countryViewMapButton"
+                type="button"
+                class="segment"
+                role="tab"
+                aria-selected="true"
+                aria-controls="countryMap"
+              >
+                Karte
+              </button>
+              <button
+                id="countryViewListButton"
+                type="button"
+                class="segment"
+                role="tab"
+                aria-selected="false"
+                aria-controls="countryChips"
+              >
+                Liste
+              </button>
+            </div>
+          </div>
+          <div id="countryMap" class="country-map" role="tabpanel" aria-label="Weltkarte der Länder">
+            <div id="countryMapMessage" class="country-map-message">Lade Karte...</div>
+          </div>
+          <div id="countryChips" class="chip-group" role="tabpanel" aria-label="Länderliste" hidden></div>
+        </div>
+
+        <div id="extraFilters" class="filters-extra"></div>
+      </section>
+
+      <div class="results-head">
+        <div>
+          <h2 id="resultTitle" aria-live="polite">Treffer</h2>
+          <p id="resultMeta" class="result-meta" aria-live="polite"></p>
+        </div>
+        <button id="resetButton" type="button" class="ghost-button">Zurücksetzen</button>
+      </div>
+
+      <section id="itemGrid" class="item-grid"></section>
+    </main>
+
+    <script type="module" src="sidepanel.js"></script>
+  </body>
+</html>

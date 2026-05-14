@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "GeoLearnr",
+  "version": "0.3.0",
+  "description": "GeoGuessr-Meta zu Bollards, Rifts, Sidewalks und Post Boxes durchsuchen und filtern.",
+  "minimum_chrome_version": "114",
+  "permissions": ["storage", "sidePanel"],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_title": "GeoLearnr",
+    "default_icon": {
+      "16": "assets/icons/icon-16.png",
+      "48": "assets/icons/icon-48.png",
+      "128": "assets/icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icons/icon-16.png",
+    "48": "assets/icons/icon-48.png",
+    "128": "assets/icons/icon-128.png"
+  },
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  }
+}
